@@ -22,7 +22,7 @@
 | ---- | ---- | ----------- |
 | url | String | The URL that is starting to be requested |
 | method | String | The method being used for the request |
-| iee  | [[InterceptEventEmitter|interceptee]] | The EventEmitter that is used to emit information from the XMLHttpRequest class |
+| iee  | [[InterceptEventEmitter\|interceptee]] | The EventEmitter that is used to emit information from the XMLHttpRequest class |
 
 ### `request-intercepted`
 
@@ -30,7 +30,7 @@
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| iee  | [[InterceptEventEmitter|interceptee]] | The EventEmitter that is used to emit information from the XMLHttpRequest class |
+| iee  | [[InterceptEventEmitter\|interceptee]] | The EventEmitter that is used to emit information from the XMLHttpRequest class |
 
 ### `websocket-intercepted`
 
@@ -38,4 +38,4 @@
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| iee  | [[InterceptEventEmitter|interceptee]] | The EventEmitter that is used to emit information from the WebSocket |
+| iee  | [[InterceptEventEmitter\|interceptee]] | The EventEmitter that is used to emit information from the WebSocket |
