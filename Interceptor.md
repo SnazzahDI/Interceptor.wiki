@@ -6,11 +6,11 @@
 
 # InterceptorPlugin
 
-| Methods | Events                  |
-| ------- | ----------------------- |
-|         | `request-intercepted`   |
-|         | `request-open`          |
-|         | `websocket-intercepted` |
+| Methods | Events                                            |
+| ------- | ------------------------------------------------- |
+|         | [`request-intercepted`](#request-intercepted)     |
+|         | [`request-open`](#request-open)                   |
+|         | [`websocket-intercepted`](#websocket-intercepted) |
 
 ## Events
 
