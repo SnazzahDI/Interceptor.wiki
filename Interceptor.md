@@ -16,6 +16,8 @@
 
 ### `request-open`
 
+Emits whenever an intercepted request has been opened.
+
 #### Arguments
 
 | Name | Type | Description |
@@ -26,6 +28,8 @@
 
 ### `request-intercepted`
 
+Emits whenever a request has been intercepted.
+
 #### Arguments
 
 | Name | Type | Description |
@@ -33,6 +37,8 @@
 | iee  | [[InterceptEventEmitter\|interceptee]] | The EventEmitter that is used to emit information from the XMLHttpRequest class |
 
 ### `websocket-intercepted`
+
+Emits whenever a websocket has been intercepted.
 
 #### Arguments
 
